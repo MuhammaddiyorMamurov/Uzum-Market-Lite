@@ -1,0 +1,37 @@
+@import "tailwindcss";
+  
+
+@theme{
+    --default-font-family: 'Playfair Display Variable', serif;
+    --color-primary: #7000ff;
+    --color-gray:#ccc;
+    --color-star:#FFD700
+}
+
+
+@layer base {
+    body {
+        @apply min-h-screen bg-white text-black
+    }
+    #root{
+        @apply min-h-screen flex flex-col
+    }
+}
+
+@layer utilities {
+    .container{
+        @apply mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8
+    }
+}
+
+@layer components {
+    .btn{
+      @apply cursor-pointer rounded-md px-4 py-2  
+    }
+    .btn-primary{
+        @apply text-white bg-primary hover:opacity-80
+    }
+    .header-btn{
+        @apply text-black font-medium bg-white hover:bg-gray-300 
+    }
+}
